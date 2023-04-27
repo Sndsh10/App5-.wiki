@@ -4,11 +4,11 @@ The game for our App5 is "Lets RUN". It is a 2D Py-game which will allow user to
 
 
 Features
-1.Player can run forward with jumping and sliding with keys.
-2.player can boost health with time.
-3.players can collect coins with time.
-4.Scoreboard will continuously change.
-5.Colliding with enemies will decrease health.
-6.Play will create sounds with the collection of coins , facing obstacles or end of the game.
-7.Game will be of different levels.
-8.If player wins, goes to next level or else, end of the game.
+> Player can run forward with jumping and sliding with keys.
+>  player can boost health with time.
+> players can collect coins with time.
+> Scoreboard will continuously change.
+> Colliding with enemies will decrease health.
+> Play will create sounds with the collection of coins , facing obstacles or in the end of the game.
+> Game will be of different levels.
+> If player wins, goes to next level or else, end of the game.
