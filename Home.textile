@@ -5,10 +5,10 @@
 Features:
 
 > Player can run forward with jumping and dodging with keys.
->  player can boost health with time.
-> players can collect coins with time.
+> Player can boost health with time.
+> Players can collect coins with time.
 > Scoreboard will continuously change.
-> Colliding with enemies will decrease health.
-> Play will create sounds with the collection of coins , facing obstacles or in the end of the game.
-> Game will be of different levels.
+> Hit by the enemy will decrease health.
+> Game will play sounds with the collection of coins , facing obstacles or in the end of the game.
+> Game has few levels.
 > If player wins, goes to next level or else, end of the game.
