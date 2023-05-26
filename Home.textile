@@ -12,3 +12,11 @@ Features:
 > Game will play sounds with the collection of coins , facing obstacles or in the end of the game.
 > Game has few levels.
 > If player wins, goes to next level or else, end of the game.
+
+![Screenshot 2023-05-26 115402](https://github.com/Sndsh10/App5-/assets/114670572/9bf64cc3-346a-45cf-ab36-43649a296cc0)
+![Screenshot 2023-05-26 115443](https://github.com/Sndsh10/App5-/assets/114670572/699b853f-5a06-4564-96d6-525e9d8d44a0)
+![Screenshot 2023-05-26 115611](https://github.com/Sndsh10/App5-/assets/114670572/47aa830b-1253-420b-9c49-4e47b9e0d1e2)
+![Screenshot 2023-05-26 115026](https://github.com/Sndsh10/App5-/assets/114670572/21537dc6-4e19-4f5c-9f93-20603fe995ce)
+![Screenshot 2023-05-26 115158](https://github.com/Sndsh10/App5-/assets/114670572/5dbacdb0-2f2a-47c8-aebd-c069020ad040)
+![Screenshot 2023-05-26 115235](https://github.com/Sndsh10/App5-/assets/114670572/f3af212d-ec33-428c-a348-6594f7bbcb88)
+![Screenshot 2023-05-26 115312](https://github.com/Sndsh10/App5-/assets/114670572/873138a2-73dc-45be-8c0e-225f283672e0)
