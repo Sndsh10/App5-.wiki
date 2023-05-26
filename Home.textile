@@ -23,3 +23,10 @@ Features:
 ![Screenshot 2023-05-26 115443](https://github.com/Sndsh10/App5-/assets/114670572/9144b54a-1e59-4a23-991c-1103c8d96ead)
 ![Screenshot 2023-05-26 115611](https://github.com/Sndsh10/App5-/assets/114670572/62b14de2-7f5a-423d-ae1b-49c6d42199f2)
 
+WIREFRAMES BELOW 
+![wire1](https://github.com/Sndsh10/App5-/assets/114670572/421fa391-6e8d-4f4b-ad80-b55d28a6c6ec)
+![wire2](https://github.com/Sndsh10/App5-/assets/114670572/9aecdbc2-71f0-4dfc-9d07-694fec55a3ee)
+![wire3](https://github.com/Sndsh10/App5-/assets/114670572/96836f04-b80e-4411-ac9b-a4dfc667868e)
+![wire4](https://github.com/Sndsh10/App5-/assets/114670572/49bc2656-5721-49be-b39c-61c479d7731e)
+
+
